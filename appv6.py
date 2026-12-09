@@ -3610,8 +3610,7 @@ elif menu == "Daftar Pustaka":
         "pada Benjamini dan Hochberg (1995) serta Wilks (2016). Dataset "
         "curah hujan yang digunakan adalah CHIRPS v3 (Funk et al., 2026)."
     )
-    st.caption("Catatan: daftar berikut menggabungkan referensi yang tercantum pada draf laporan Kelompok 8 dengan rujukan metode/data yang relevan. Periksa kembali kesesuaian setiap sumber dengan sitasi yang benar-benar digunakan pada naskah final.")
-
+    
     references = [
         "Affandy NA, Prayoga D, Dhana RR, Iranata D. 2026. Pemetaan kerentanan dan peramalan kekeringan meteorologis di DAS Blega menggunakan indeks China-Z multiskala dan model SARIMA. Jurnal Sains dan Teknologi. 5(1):78–94. doi:10.32492/nucleus.v5i1.5106.",
         "Alim MK, Maulana DA. 2025. Prediksi kekeringan ekstrem di Jawa Timur menggunakan Generalized Pareto Distribution (GPD). MATHunesa: Jurnal Ilmiah Matematika. 13(2):597–606. doi:10.26740/mathunesa.v13n2.p597-606.",
