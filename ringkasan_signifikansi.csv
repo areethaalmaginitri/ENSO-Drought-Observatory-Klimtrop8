@@ -1,0 +1,13 @@
+variabel,musim,kontras,nA,nB,rata2_selisih,persen_sel_p_lokal,persen_sel_lolos_FDR
+SPI,JJA,Modoki − Netral,4,9,-1.195209875325153,63.6,0.0
+SPI,JJA,Konvensional − Netral,6,9,-1.1550865850861611,88.1,79.7
+SPI,JJA,Modoki − Konvensional,4,6,-0.04012329023899199,0.6,0.0
+SPI,SON,Modoki − Netral,4,9,-0.9998680110629354,55.5,0.0
+SPI,SON,Konvensional − Netral,6,9,-1.3725830312070553,100.0,100.0
+SPI,SON,Modoki − Konvensional,4,6,0.3727150201441201,0.0,0.0
+CDD,JJA,Modoki − Netral,4,9,10.660074411212253,44.7,0.0
+CDD,JJA,Konvensional − Netral,6,9,7.699465395174108,38.4,0.0
+CDD,JJA,Modoki − Konvensional,4,6,2.960609016038145,5.4,0.0
+CDD,SON,Modoki − Netral,4,9,7.439947261956364,18.4,0.0
+CDD,SON,Konvensional − Netral,6,9,18.44368588354284,81.9,79.2
+CDD,SON,Modoki − Konvensional,4,6,-11.003738621586477,26.6,0.0
